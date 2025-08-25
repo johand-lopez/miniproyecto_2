@@ -30,6 +30,8 @@ nbclient.exceptions.CellTimeoutError: A cell timed out while it was being execut
 The message was: Cell execution timed out.
 Here is a preview of the cell contents:
 -------------------
-df = pd.read_csv(r"C:/Users/johan/Downloads/Tarea-carros/vehicles.csv")
+['alpha = [0.01, 0.1, 1, 10, 100]', 'ridge_cv = RidgeCV(alphas=alpha, cv=5)', '', 'ridge_cv.fit(X_train_reg, y_train_reg)', '']
+...
+["         'r--', lw=2)", 'plt.xlabel("Valores reales")', 'plt.ylabel("Predicciones")', 'plt.title("Predicciones vs Valores Reales - Ridge")', 'plt.show()']
 -------------------
 
